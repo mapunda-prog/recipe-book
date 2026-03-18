@@ -8,6 +8,8 @@
 - peas
 - mushrooms
 - onions
+- tomatoes
+- Limes
 
 
 ## Instructions
